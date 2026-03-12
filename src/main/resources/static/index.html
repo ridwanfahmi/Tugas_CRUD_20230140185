@@ -1,68 +1,98 @@
 <!DOCTYPE html>
 <html>
 <head>
+
+    <meta charset="UTF-8">
     <title>CRUD Data KTP</title>
 
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/style.css">
 
 </head>
 
 <body>
 
-<h2>Form Data KTP</h2>
+<div class="container">
 
-<form id="ktpForm">
+    <h1>Manajemen Data KTP</h1>
 
-    <input type="hidden" id="id">
+    <div class="main-layout">
 
-    <label>Nomor KTP</label>
-    <input type="text" id="nomorKtp" required>
+        <div class="card form-card">
 
-    <label>Nama Lengkap</label>
-    <input type="text" id="namaLengkap" required>
+            <h2>Form Data KTP</h2>
 
-    <label>Alamat</label>
-    <input type="text" id="alamat" required>
+            <form id="ktpForm">
 
-    <label>Tanggal Lahir</label>
-    <input type="date" id="tanggalLahir">
+                <input type="hidden" id="id">
 
-    <label>Jenis Kelamin</label>
-    <select id="jenisKelamin">
-        <option value="Laki-laki">Laki-laki</option>
-        <option value="Perempuan">Perempuan</option>
-    </select>
+                <div class="form-group">
+                    <label>Nomor KTP</label>
+                    <input type="text" id="nomorKtp">
+                </div>
 
-    <button type="submit">Simpan</button>
+                <div class="form-group">
+                    <label>Nama Lengkap</label>
+                    <input type="text" id="namaLengkap">
+                </div>
 
-</form>
+                <div class="form-group">
+                    <label>Alamat</label>
+                    <input type="text" id="alamat">
+                </div>
 
-<hr>
+                <div class="form-group">
+                    <label>Tanggal Lahir</label>
+                    <input type="date" id="tanggalLahir">
+                </div>
 
-<h2>Data KTP</h2>
+                <div class="form-group">
+                    <label>Jenis Kelamin</label>
+                    <select id="jenisKelamin">
+                        <option value="">Pilih</option>
+                        <option value="Laki-laki">Laki-laki</option>
+                        <option value="Perempuan">Perempuan</option>
+                    </select>
+                </div>
 
-<table border="1">
+                <button type="submit">Simpan Data</button>
 
-    <thead>
-    <tr>
-        <th>ID</th>
-        <th>Nomor KTP</th>
-        <th>Nama</th>
-        <th>Alamat</th>
-        <th>Tanggal Lahir</th>
-        <th>Jenis Kelamin</th>
-        <th>Aksi</th>
-    </tr>
-    </thead>
+            </form>
 
-    <tbody id="ktpTable">
-    </tbody>
+        </div>
 
-</table>
 
-<script src="script.js"></script>
+        <div class="card table-card">
+
+            <h2>Daftar Data KTP</h2>
+
+            <table>
+
+                <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nomor KTP</th>
+                    <th>Nama</th>
+                    <th>Alamat</th>
+                    <th>Tanggal Lahir</th>
+                    <th>Jenis Kelamin</th>
+                    <th>Aksi</th>
+                </tr>
+                </thead>
+
+                <tbody id="ktpTable">
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/script.js"></script>
 
 </body>
 </html>
