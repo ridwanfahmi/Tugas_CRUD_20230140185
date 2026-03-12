@@ -27,8 +27,8 @@ function loadData(){
                 <td>${ktp.jenisKelamin}</td>
 
                 <td>
-                    <button onclick="editData(${ktp.id})">Edit</button>
-                    <button onclick="deleteData(${ktp.id})">Delete</button>
+                    <button class="btn-edit" onclick="editData(${ktp.id})">Edit</button>
+                    <button class="btn-delete" onclick="deleteData(${ktp.id})">Delete</button>
                 </td>
 
                 </tr>
