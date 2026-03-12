@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
+
 <head>
 
     <meta charset="UTF-8">
-    <title>CRUD Data KTP</title>
+    <title>Manajemen Data KTP</title>
 
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
@@ -13,11 +14,16 @@
 
 <body>
 
+<!-- NOTIFICATION -->
+<div id="notification"></div>
+
 <div class="container">
 
     <h1>Manajemen Data KTP</h1>
 
     <div class="main-layout">
+
+        <!-- FORM -->
 
         <div class="card form-card">
 
@@ -29,17 +35,17 @@
 
                 <div class="form-group">
                     <label>Nomor KTP</label>
-                    <input type="text" id="nomorKtp">
+                    <input type="text" id="nomorKtp" placeholder="Masukkan nomor KTP" required>
                 </div>
 
                 <div class="form-group">
                     <label>Nama Lengkap</label>
-                    <input type="text" id="namaLengkap">
+                    <input type="text" id="namaLengkap" placeholder="Masukkan nama lengkap" required>
                 </div>
 
                 <div class="form-group">
                     <label>Alamat</label>
-                    <input type="text" id="alamat">
+                    <input type="text" id="alamat" placeholder="Masukkan alamat" required>
                 </div>
 
                 <div class="form-group">
@@ -49,8 +55,8 @@
 
                 <div class="form-group">
                     <label>Jenis Kelamin</label>
-                    <select id="jenisKelamin">
-                        <option value="">Pilih</option>
+                    <select id="jenisKelamin" required>
+                        <option value="">-- Pilih Jenis Kelamin --</option>
                         <option value="Laki-laki">Laki-laki</option>
                         <option value="Perempuan">Perempuan</option>
                     </select>
@@ -63,6 +69,8 @@
         </div>
 
 
+        <!-- TABLE -->
+
         <div class="card table-card">
 
             <h2>Daftar Data KTP</h2>
@@ -70,18 +78,23 @@
             <table>
 
                 <thead>
+
                 <tr>
                     <th>ID</th>
                     <th>Nomor KTP</th>
-                    <th>Nama</th>
+                    <th>Nama Lengkap</th>
                     <th>Alamat</th>
                     <th>Tanggal Lahir</th>
                     <th>Jenis Kelamin</th>
                     <th>Aksi</th>
                 </tr>
+
                 </thead>
 
                 <tbody id="ktpTable">
+
+                <!-- DATA AJAX -->
+
                 </tbody>
 
             </table>
@@ -95,4 +108,5 @@
 <script src="/script.js"></script>
 
 </body>
+
 </html>
