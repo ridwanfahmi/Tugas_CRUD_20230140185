@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CRUD Data KTP</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h2>Form Data KTP</h2>
+
+<form id="ktpForm">
+
+    <input type="hidden" id="id">
+
+    <label>Nomor KTP</label>
+    <input type="text" id="nomorKtp" required>
+
+    <label>Nama Lengkap</label>
+    <input type="text" id="namaLengkap" required>
+
+    <label>Alamat</label>
+    <input type="text" id="alamat" required>
+
+    <label>Tanggal Lahir</label>
+    <input type="date" id="tanggalLahir">
+
+    <label>Jenis Kelamin</label>
+    <select id="jenisKelamin">
+        <option value="Laki-laki">Laki-laki</option>
+        <option value="Perempuan">Perempuan</option>
+    </select>
+
+    <button type="submit">Simpan</button>
+
+</form>
+
+<hr>
+
+<h2>Data KTP</h2>
+
+<table border="1">
+
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Nomor KTP</th>
+        <th>Nama</th>
+        <th>Alamat</th>
+        <th>Tanggal Lahir</th>
+        <th>Jenis Kelamin</th>
+        <th>Aksi</th>
+    </tr>
+    </thead>
+
+    <tbody id="ktpTable">
+    </tbody>
+
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
